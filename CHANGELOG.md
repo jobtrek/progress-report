@@ -1,6 +1,14 @@
 # Changelog
 
 
+## [2.0.60](https://github.com/jobtrek/progress-report/compare/v2.0.59...v2.0.60) (2026-12-14)
+
+
+### Build System
+
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.2 ([#238](https://github.com/jobtrek/progress-report/issues/238)) ([4cd20cc](https://github.com/jobtrek/progress-report/commit/4cd20cc327f8f0ac29afd475162c22fa05b3b288))
+* **deps:** bump the production-dependencies group across 1 directory with 3 updates ([#237](https://github.com/jobtrek/progress-report/issues/237)) ([43a3b01](https://github.com/jobtrek/progress-report/commit/43a3b018a20b25fa3a040376849adc7a350c919a))
+
 ## [2.0.59](https://github.com/jobtrek/progress-report/compare/v2.0.58...v2.0.59) (2026-11-16)
 
 
